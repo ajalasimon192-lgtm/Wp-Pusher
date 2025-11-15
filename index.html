@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/ee3cbe3807.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav>
+      <img src="images/logo.png" alt="the logo of wp pusher" height="70px" />
+
+      <div>
+        <ul>
+          <li><a href="#">Download</a></li>
+          <li><a href="#">Learn More</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+        <button class="acct">Account</button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Main Section -->
+      <div class="main-container">
+        <div class="info-card">
+          <section class="checkout">
+            <p class="header">Checkout</p>
+            <hr />
+            <form action="">
+              <div class="info">
+                <h3>
+                  <div class="number">1</div>
+                  Your Basic Information
+                </h3>
+                <div class="basic-info">
+                  <div>
+                    <label for="first">First Name</label>
+                    <input type="text" placeholder="John" required />
+                  </div>
+                  <div>
+                    <label for="Last">Last Name</label>
+                    <input type="text" placeholder="Doe" required />
+                  </div>
+                </div>
+                <div class="mail">
+                  <label for="email">E-mail</label>
+                  <input
+                    type="email"
+                    placeholder="johndoe@example.com"
+                    required
+                  />
+                </div>
+              </div>
+              <hr />
+              <!-- Second main content -->
+              <div class="pay">
+                <h3><div class="number">2</div> Your Payment Information</h3>
+                <div class="cc">
+                  <label for="credit">Credit Card</label>
+                  <div class="input">
+                    <input type="number" placeholder="MM/YY" class="month" />
+                    <input
+                      type="text"
+                      placeholder="CVV"
+                      maxlength="3"
+                      size="3"
+                      class="cvv"
+                    />
+                  </div>
+                </div>
+              </div>
+              <hr />
+              <button class="buy">Buy WP Pusher</button>
+            </form>
+            <p class="help">
+              <i class="fa-regular fa-circle-question" style="color: #548bc5;"></i> <b>Need any help?</b>
+              <span> Don't hesistate to <a href="#">contact</a> support! </span>
+            </p>
+            <div class="stripe">Powered by<strong>stripe</strong></div>
+          </section>
+
+          <!-- Description  Sidebar -->
+          <section class="desc">
+            <p class="free">
+              <b>Freelancer</b>
+            </p>
+            <p class="plan">
+              <span><sup>$ </sup> 99</span>/year
+            </p>
+            <p class="auto">Automatically renews after 1 year</p>
+            <ul>
+              <li>
+                <i
+                  class="fa-regular fa-circle-check"
+                  style="color: #b9f5ff"
+                ></i>
+                Use on <b>5</b> client sites
+              </li>
+              <li>
+                <i
+                  class="fa-regular fa-circle-check"
+                  style="color: #b9f5ff"
+                ></i>
+                Private respositories
+              </li>
+              <li>
+                <i
+                  class="fa-regular fa-circle-check"
+                  style="color: #b9f5ff"
+                ></i>
+                Email Support
+              </li>
+            </ul>
+
+            <p class="need">Need 20 client sites?</p>
+            <p class="agency-link">
+              <a href="#"><strong>Switch to the Ageny plan</strong></a>
+            </p>
+            <hr />
+            <p class="write-up">
+              FTP is horrible to deal with. WP Pusher solve that issue, and the
+              customer support is awesome!
+            </p>
+
+            <div class="creator">
+              <img
+                src="images/kirk.png"
+                alt="image of the ceo"
+                width="50px"
+                height="50px"
+              />
+              <p>Kirk Beard</p>
+            </div>
+          </section>
+        </div>
+        <p class="copy">&copy; 2018 WP Pusher IVS . <a href="#">Terms of Service</a>
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
